@@ -261,10 +261,10 @@ export const CONTENT = {
     },
     portfolioPage: {
       badge: 'محصولات',
-      titleMain: 'اکوسیستمی از ابزارهای',
-      titleAccent: 'نوآورانه حوزه سلامت',
-      p1: 'در آرشید تک، هر محصول برای پاسخ به یک نیاز مشخص در زنجیره سلامت، داروسازی و آموزش علوم پزشکی شکل گرفته است. هدف ما ساخت ابزارهایی است که هم از نظر علمی دقیق باشند و هم در استفاده روزمره روان و قابل اتکا.',
-      p2: 'از مراجع بالینی آفلاین‌محور تا پلتفرم‌های تعاملی آموزش داروسازی، مجموعه محصولات ما گام‌هایی عملی برای نزدیک‌تر کردن حوزه سلامت به استانداردهای روز فناوری هستند.',
+      titleMain: 'نخستین آجرهای زیرساخت',
+      titleAccent: 'صنعت داروی هوشمند',
+      p1: 'در آرشید تک، تحول در صنعت دارو را نه از شعارهای انتزاعی، بلکه از اصول اولیه و ساخت پله‌به‌پله زیرساخت‌های کاربردی شروع کرده‌ایم. هر محصول ما یک گلوگاه واقعی را در کار روزمره داروسازان، کادر درمان و دانشجویان علوم دارویی حل می‌کند.',
+      p2: 'از مراجع بالینی آفلاین‌محور تا پلتفرم‌های تعاملی آموزش داروسازی، این محصولات نقطه آغاز مسیری هستند که به هوشمندسازی داروخانه‌ها، تسلط بر جریان داده‌های سلامت و دموکراتیزه کردن دسترسی به دارو می‌رسد.',
     },
     contactPage: {
       badge: 'تماس با ما',
@@ -466,10 +466,10 @@ export const CONTENT = {
     },
     portfolioPage: {
       badge: 'PORTFOLIO',
-      titleMain: 'Building an Ecosystem of',
-      titleAccent: 'Healthcare Innovators',
-      p1: 'Every platform in the Arshid Tech portfolio is built to address a concrete gap in clinical pharmacy, medical education, or healthcare delivery—combining verified domain content with dependable engineering.',
-      p2: 'From offline-first clinical references to interactive educational platforms, our products represent steady steps toward bringing modern software standards to everyday healthcare.',
+      titleMain: 'The First Building Blocks of',
+      titleAccent: 'Smart Pharmaceutical Infrastructure',
+      p1: 'At Arshid Tech, we approach pharmaceutical transformation from first principles—building practical infrastructure layer by layer rather than stopping at grand ideas. Each product solves a concrete bottleneck for pharmacists, clinicians, and pharmacy students.',
+      p2: 'From offline-first clinical references to interactive pharmacy education platforms, these products are the starting point of a roadmap toward smart pharmacies, real-time health data, and democratized access to medicine.',
     },
     contactPage: {
       badge: 'CONTACT',
